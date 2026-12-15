@@ -1,0 +1,13 @@
+# The Steering Committee is the organisation team; its members are listed in
+# https://github.com/surfshark/dausos/blob/main/MAINTAINERS.md
+# and membership ends with the role (GOVERNANCE.md, section 3).
+# The ruleset on main requires two approvals for every change and lets only
+# the Steering Committee merge and tag (GOVERNANCE.md, section 4).
+
+*                @surfshark/dausos-steering-committee
+/LICENSE         @surfshark/dausos-steering-committee
+/PATENTS.md      @surfshark/dausos-steering-committee
+/TRADEMARKS.md   @surfshark/dausos-steering-committee
+/EXPORT.md       @surfshark/dausos-steering-committee
+/GOVERNANCE.md   @surfshark/dausos-steering-committee
+/MAINTAINERS.md  @surfshark/dausos-steering-committee
