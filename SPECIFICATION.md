@@ -119,11 +119,15 @@ document.
   system store. It verifies the presented chain against those roots
   with the configured hostname, and rejects a chain in which any
   certificate is not ML-DSA-87 keyed and ML-DSA-87 signed (section 3.3).
-- ALPN: the reference client offers `http/1.1`, followed by any
-  protocols it is configured with; the reference server serves
-  `http/1.1` only and closes the connection after each response. The
-  reference client opens a new connection for every request and never
-  follows redirects.
+- ALPN is optional. The reference client offers exactly the protocols
+  it is configured with, none by default; with none, its ClientHello
+  has no ALPN extension. The reference server offers `http/1.1`,
+  followed by any protocols it is configured with, and accepts a
+  client that offers no ALPN. It speaks HTTP/1.1 whichever of them is
+  selected, refuses a client that offers only other protocols with the
+  TLS alert `no_application_protocol`, and closes the connection after
+  each response. The reference client opens a new connection for every
+  request and never follows redirects.
 - Requests and responses are JSON. The reference client sends
   `Content-Type: application/json` and so does the reference server on
   a SessionResponse; a client MUST NOT require one.
